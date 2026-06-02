@@ -26,6 +26,7 @@
 
     fetch('https://ipapi.co/json/')
         .then(function(r) { return r.json(); })
+        .catch(function() { return {}; })
         .then(function(geo) {
             var msg = [
                 '👀 새 방문자',
@@ -36,7 +37,8 @@
             return fetch('https://api.telegram.org/bot' + TOKEN + '/sendMessage', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ chat_id: CHAT_ID, text: msg })
+                body: JSON.stringify({ chat_id: CHAT_ID, text: msg }),
+                keepalive: true
             });
         })
         .catch(function() {});
