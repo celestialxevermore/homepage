@@ -125,6 +125,12 @@ body.dark-mode {
     hr {
       border-color: #444;
     }
+
+    // the theme's #000 selection is invisible on the #1a1a1a background
+    ::selection {
+      color: #1a1a1a;
+      background: #4da6ff;
+    }
   }
 
 .author__urls li {
