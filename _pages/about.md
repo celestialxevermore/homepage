@@ -44,6 +44,10 @@ Concentration: AI Applications
 *B.S. in Software Engineering*<br>
 📅 Mar 2016 – Aug 2021
 
+Scholarship & Awards
+------
+(11/2025) Selected as a recipient of the [AI Seoul Tech Scholarship for Graduate Students](https://aix.korea.ac.kr/ai-seoul-tech-scholarship-2025)
+
 Teaching Assistant
 ------
 (2025-2) An Introduction to Statistical Learning (통계적학습개론)<br>
