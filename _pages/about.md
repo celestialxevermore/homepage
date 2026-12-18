@@ -68,7 +68,7 @@ Beyond Research
   | Season | G | W | L | IP | H | ER | K | ERA | WHIP |
   |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
   | 2017 | 3 | 1 (as starter) | 0 | – | – | – | 15 | 7.88 | 2.25 |
-  | 2018 (career high) | – | 0 | 0 | 2 | 3 | 1 | 3 | 3.50 | 3.00 |
+  | 2018 | – | 0 | 0 | 2 | 3 | 1 | 3 | 3.50 | 3.00 |
 - ⚫⚪ Go (Baduk): Amateur 2 dan; 295 W – 225 L online, mostly against Chinese players
 - 🏋️ Weight Training, 🖋️ Poetry
 - 🐋 Drink Moby-Dick
