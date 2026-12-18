@@ -53,6 +53,13 @@ Teaching Assistant
 (2025-2) An Introduction to Statistical Learning (통계적학습개론)<br>
 (2026-2) An Introduction to Statistical Learning (통계적학습개론)
 
+Experience
+------
+(08/2021) Secondary School Teacher Certificate (Grade 2, English), Ministry of Education, Korea<br>
+(06/2021 – 09/2021) Front-End Engineering Intern, Kakao<br>
+(03/2021) Passed the first-round coding test for the 11th Software Maestro program<br>
+(12/2018 – 02/2019) iOS App Development Program, Chung-Ang University & Coder's High
+
 Contact Me. 
 ------
 If you have any interest or discussions, please contact : <kjr5189@gmail.com>
