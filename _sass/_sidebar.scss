@@ -87,6 +87,8 @@
     border-radius: 0;
 
     @include breakpoint($large) {
+      width: calc(100% + 1cm);
+      max-width: calc(175px + 1cm);
       padding: 5px;
       border: 1px solid $border-color;
     }
