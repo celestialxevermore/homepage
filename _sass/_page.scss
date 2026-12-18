@@ -55,6 +55,12 @@
     border-bottom: 1px solid $border-color;
   }
 
+  // dividers stop at 800px instead of running to the edge of the wide layout
+  h2,
+  hr {
+    max-width: 800px;
+  }
+
   p, li, dl {
     font-size: 1em;
   }
