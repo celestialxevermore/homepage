@@ -60,7 +60,7 @@ Experience
 (03/2021) Passed the first-round coding test for the 11th Software Maestro program<br>
 (12/2018 – 02/2019) iOS App Development Program, Chung-Ang University & Coder's High
 
-Contact Me. 
+Contact
 ------
-If you have any interest or discussions, please contact : <kjr5189@gmail.com>
+If you have any interest or discussions, please contact : <key2317@korea.ac.kr>
 
