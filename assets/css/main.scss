@@ -155,3 +155,17 @@ body:not(.dark-mode) #dark-mode-toggle {
 }
 
 
+.edu {
+  margin-bottom: 1em;
+}
+
+.edu > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1em;
+}
+
+.edu ul {
+  margin: 0;
+}
