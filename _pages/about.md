@@ -28,9 +28,8 @@ Education
 ------
 **Korea University** — *Ph.D. Candidate in Artificial Intelligence*<br>
 📅 Sep 2024 – Present · Seoul, Korea<br>
-*(Actionable Intelligence Lab, led by Prof. Changhee Lee)*
-
-- Completed all coursework (2026); dissertation in progress
+*(Actionable Intelligence Lab, led by Prof. Changhee Lee)*<br>
+Completed all coursework (2026); dissertation in progress
 
 ---
 
@@ -44,6 +43,11 @@ Concentration: AI Applications
 📅 Mar 2014 – Aug 2021 · Seoul, Korea<br>
 *B.S. in Software Engineering*<br>
 📅 Mar 2016 – Aug 2021
+
+Teaching Assistant
+------
+(2025-2) An Introduction to Statistical Learning (통계적학습개론)<br>
+(2026-2) An Introduction to Statistical Learning (통계적학습개론)
 
 Contact Me. 
 ------
