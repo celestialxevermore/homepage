@@ -1,44 +1,51 @@
 ---
-layout: archive
+layout: single
 title: "Projects"
 permalink: /projects/
 author_profile: true
 ---
 
 ## Featured Projects
-### My Secret HERO: Health Evaluation and RestOration (August 2024 ~ Now)
-- Collaborating Institution: Chonnam National University Hwasun Hospital
-- Research Area : technology for unobtrusive detection of depression and suicidal ideation based on digitally verified biobehavioral patterns.
-- Project Highlights : 
-    - Leveraging LLMs and Foundation Models to extract patient activity patterns and capture synergistic interactions
-    - Developing digital biomarkers through multivariate time series analysis
-    - Addressing challenges of small sample sizes in healthcare data
-    - Implementing robust methods for handling missing data and noise in time series analysis
-    - Creating models resilient to high inter-individual variability in behavioral patterns
 
-### Time Series Forecasting for Handover Optimization (August 2024 ~ Now)
-- Collaborating Institution: Electronics and Telecommunications Research Institute (ETRI), South Korea
-- Research Area: Wireless Communications, Machine Learning
-- Focus: 
-    - Time Series Forecasting for Handover Prediction and Optimization
-- Objective: 
-    - To enhance the efficiency and reliability of handover mechanisms in next-generation wireless networks using state-of-the-art machine learning techniques
+**[Research] My Secret HERO: Health Evaluation and RestOration** *(Aug 2024 – Present)*<br>
+Joint research with Chonnam National University Hwasun Hospital on unobtrusive detection of depression and suicidal ideation from digitally verified biobehavioral patterns. The project uses LLMs and foundation models to extract patients' activity patterns and the interactions among them, and builds digital biomarkers from multivariate time series. It also deals with problems common in clinical data: small samples, missing and noisy time series, and large behavioral differences between individuals.
 
-### ML Prediction model development for Child Abusing Provention (Februrary 2024 ~ July 2024)
-- Industry-University Cooperation project, Korea Social Security Information Service
-- Main Positions and Required Skills: Machine learning programming (sub) 
+`Digital Biomarkers` `Mental Health` `Multivariate Time Series` `LLMs`
 
-### Fake News Detection NLP Project (October 2022 ~ June 2023)
-- Industry-University Cooperation project, Korea Ceative content agency
-- Graph Neural Network modeling for efficient Fake News Detection Framework.
-- Main Positions and Required Skills: Deep learning programming (sub), and paper writing. 
+---
 
-### The next generation Text-Video-Retrieval Development (October 2022 ~ June 2023)
-- Industry-University Cooperation project 
-- Submission to ACMMM 2023 as the 1st author
-- Main Positions and Required Skills: main student researcher, project manager. 
+**[Research] Time Series Forecasting for Handover Optimization** *(Aug 2024 – Present)*<br>
+Joint research with ETRI (Electronics and Telecommunications Research Institute) on time series forecasting for handover prediction in next-generation wireless networks. The goal is to make handover more efficient and reliable.
 
-### Summer Internship Program: KaKao operation. (June 2021 ~ September 2021) 
-- Employment-linked Internship program
-- Front-end Engineering
-- Required Skills: Reactive Web Programming - React, JavaScript.  
+`Time Series Forecasting` `Wireless Communications` `Machine Learning`
+
+---
+
+**[Industry-Academia] ML Prediction Model for Child Abuse Prevention** *(Feb 2024 – Jul 2024)*<br>
+Industry-academia project with the Korea Social Security Information Service. Developed machine learning prediction models for child abuse prevention.<br>
+**Role:** Machine learning programming (supporting role)
+
+`Machine Learning` `Child Abuse Prevention`
+
+---
+
+**[Industry-Academia] Fake News Detection with Graph Neural Networks** *(Oct 2022 – Jun 2023)*<br>
+Industry-academia project with the Korea Creative Content Agency. Built a graph neural network framework for efficient fake news detection.<br>
+**Role:** Deep learning programming (supporting role) and paper writing
+
+`Graph Neural Networks` `NLP` `Fake News Detection`
+
+---
+
+**[Industry-Academia] Next-Generation Text-Video Retrieval** *(Oct 2022 – Jun 2023)*<br>
+Industry-academia project on text-video retrieval. Submitted the results to ACM MM 2023 as first author.<br>
+**Role:** Lead student researcher and project manager
+
+`Text-Video Retrieval` `Multimodal Learning`
+
+---
+
+**[Internship] Front-End Engineering at Kakao** *(Jun 2021 – Sep 2021)*<br>
+Employment-linked summer internship. Worked on front-end engineering with React and JavaScript.
+
+`React` `JavaScript` `Front-End`

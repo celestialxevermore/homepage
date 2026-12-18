@@ -131,6 +131,13 @@ body.dark-mode {
       color: #fff;
       background: #063aa4;
     }
+
+    // tag chips: the theme's #fafafa code background is unreadable under light text
+    p > code,
+    li > code {
+      background: #2a2a2a;
+      border-color: transparent;
+    }
   }
 
 .author__urls li {
