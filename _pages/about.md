@@ -34,7 +34,7 @@ Education
 
 ---
 
-**Chung-Ang University** — *M.Eng. in Artificial Intelligence*<br>
+**Chung-Ang University** — *M.S. in Artificial Intelligence*<br>
 📅 Sep 2021 – Feb 2024 · Seoul, Korea<br>
 Concentration: AI Applications
 
