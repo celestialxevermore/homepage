@@ -132,6 +132,18 @@ body.dark-mode {
       background: #063aa4;
     }
 
+    // tables: the theme's near-white header is unreadable under light text
+    thead {
+      background-color: #2a2a2a;
+    }
+
+    table,
+    thead,
+    th,
+    td {
+      border-color: #444;
+    }
+
     // tag chips: the theme's #fafafa code background is unreadable under light text
     p > code,
     li > code {
