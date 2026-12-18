@@ -60,6 +60,16 @@ Experience
 (03/2021) Passed the first-round coding test for the 11th Software Maestro program<br>
 (12/2018 – 02/2019) iOS App Development Program, Chung-Ang University & Coder's High
 
+Beyond Research
+------
+- 🥊 Boxing: Competed in two amateur boxing tournaments in Seoul (Mar 2025, Sep 2026)
+- ⚾ Baseball: Left-handed pitcher in an amateur baseball league (2014 – 2018); also played first base and right field
+  - 2017: 3 G, 1 W (as starter), 0 L, 15 K, 7.88 ERA, 2.25 WHIP
+  - 2018 (career high): 0 W, 0 L, 2 IP, 3 H, 1 ER, 3 K, 3.50 ERA, 3.00 WHIP
+- ⚫⚪ Go (Baduk): Amateur 2 dan; 295 W – 225 L online, mostly against Chinese players
+- 🏋️ Weight Training, 🖋️ Poetry
+- 🐋 Drink Moby-Dick
+
 Contact
 ------
 If you have any interest or discussions, please contact : <key2317@korea.ac.kr>
